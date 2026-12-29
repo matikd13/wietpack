@@ -1,0 +1,13 @@
+name = "Energized Power"
+filename = "energizedpower-3.0.17-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6pku8gW1/versions/wALghZu8/energizedpower-3.0.17%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "24da9c31673e5f2517d00678cafe8712064d1404aa032459c467aadf83a93813b3f13218f534c69fb2cfc36a1ca4ab17280d16ebc6b4258ed9195786bcbc93a5"
+
+[update]
+[update.curseforge]
+file-id = 10597066
+project-id = 782147

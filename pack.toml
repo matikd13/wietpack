@@ -1,0 +1,12 @@
+name = "Wietpack"
+version = "2.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f6cc2da45042fb608d96b8eae4ff6e0e4f0063bbda9c389b1a0acbaec4913997"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

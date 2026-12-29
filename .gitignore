@@ -1,4 +1,4 @@
-mods/
+*.jar
+*.zip
 shaderpacks/
 build/
-config/jei/world
