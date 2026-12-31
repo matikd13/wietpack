@@ -101,6 +101,11 @@ hash = "9a542654f71c77675cf962a61d17ca9efbefece2a495d8ec88d4d7e2c5ff0e17"
 metafile = true
 
 [[files]]
+file = "mods/dubcraft.pw.toml"
+hash = "63e31d88edf93ebc91f06ffd172e9a2649dd113b883aa4e78daf2b2627f59e97"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "4020df54b798b81b947491df495b5b355fd0aa6ff6f66c90fdfbe7c0c5f1953a"
 metafile = true
@@ -427,5 +432,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "d8f800208bb35a74d7ea7e2e31e9b81e74e595fdfaf9cbda80cc8ba2cb27b1ea"
+hash = "04bcdc30355602f821c1f4c8f4fc1d6f75b65ffd413c4a16df6acf454e53d911"
 preserve = true

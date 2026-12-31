@@ -16,3 +16,5 @@ key_gui.xaero_enlarge_map:key.keyboard.m:ALT
 key_key.dungeonconfig.open:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.comma:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.period:ALT
+key_key.dubcraft.open_voicechat:key.keyboard.semicolon
+key_key.dubcraft.open:key.keyboard.unknown
